@@ -1,0 +1,42 @@
+schema_version: '1.0'
+id: kalmarctf
+name: KalmarCTF
+country: DK
+organizer:
+  name: kalmarunionen
+  website: null
+website: https://kalmarc.tf/
+description: KalmarCTF is a capture-the-flag competition organised by kalmarunionen. The archive contains 4 edition(s), from 2023 to 2026.
+metadata:
+  established_year: 2023
+  recurring: true
+  formats:
+  - jeopardy
+status: active
+verification: verified
+references:
+- title: CTFtime competition page
+  url: https://ctftime.org/ctf/813/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 1878
+  url: https://ctftime.org/event/1878/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2227
+  url: https://ctftime.org/event/2227/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2599
+  url: https://ctftime.org/event/2599/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: CTFtime event 2983
+  url: https://ctftime.org/event/2983/
+  type: third_party_archive
+  accessed: '2026-12-05'
+- title: Archive directory
+  url: https://github.com/sajjadium/ctf-archives/tree/main/ctfs/KalmarCTF
+  type: third_party_archive
+  accessed: '2026-12-05'
+notes: Country inferred from the countries of the teams organising the CTFtime events.
